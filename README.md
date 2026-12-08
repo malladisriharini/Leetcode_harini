@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/malladisriharini/Leetcode_harini/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
+| [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/malladisriharini/Leetcode_harini/tree/master/1046-last-stone-weight) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/malladisriharini/Leetcode_harini/tree/master/0743-network-delay-time) |
 | [0872-leaf-similar-trees](https://github.com/malladisriharini/Leetcode_harini/tree/master/0872-leaf-similar-trees) |
+| [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/malladisriharini/Leetcode_harini/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/malladisriharini/Leetcode_harini/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
+| [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/malladisriharini/Leetcode_harini/tree/master/1260-shift-2d-grid) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/malladisriharini/Leetcode_harini/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/malladisriharini/Leetcode_harini/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 ## Number Theory
 |  |
@@ -465,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/malladisriharini/Leetcode_harini/tree/master/0743-network-delay-time) |
+| [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/malladisriharini/Leetcode_harini/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Graph Theory
