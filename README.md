@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/malladisriharini/Leetcode_harini/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/malladisriharini/Leetcode_harini/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/malladisriharini/Leetcode_harini/tree/master/1046-last-stone-weight) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/malladisriharini/Leetcode_harini/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/malladisriharini/Leetcode_harini/tree/master/1260-shift-2d-grid) |
@@ -471,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/malladisriharini/Leetcode_harini/tree/master/0743-network-delay-time) |
+| [0994-rotting-oranges](https://github.com/malladisriharini/Leetcode_harini/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/malladisriharini/Leetcode_harini/tree/master/1448-count-good-nodes-in-binary-tree) |
