@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/malladisriharini/Leetcode_harini/tree/master/1260-shift-2d-grid) |
 | [1310-xor-queries-of-a-subarray](https://github.com/malladisriharini/Leetcode_harini/tree/master/1310-xor-queries-of-a-subarray) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/malladisriharini/Leetcode_harini/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/malladisriharini/Leetcode_harini/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1672-richest-customer-wealth](https://github.com/malladisriharini/Leetcode_harini/tree/master/1672-richest-customer-wealth) |
 | [1720-decode-xored-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/1720-decode-xored-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/malladisriharini/Leetcode_harini/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1162-as-far-from-land-as-possible](https://github.com/malladisriharini/Leetcode_harini/tree/master/1162-as-far-from-land-as-possible) |
 | [1254-number-of-closed-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/malladisriharini/Leetcode_harini/tree/master/1260-shift-2d-grid) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/malladisriharini/Leetcode_harini/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [1672-richest-customer-wealth](https://github.com/malladisriharini/Leetcode_harini/tree/master/1672-richest-customer-wealth) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/malladisriharini/Leetcode_harini/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1992-find-all-groups-of-farmland](https://github.com/malladisriharini/Leetcode_harini/tree/master/1992-find-all-groups-of-farmland) |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/malladisriharini/Leetcode_harini/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/malladisriharini/Leetcode_harini/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/malladisriharini/Leetcode_harini/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/malladisriharini/Leetcode_harini/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
@@ -591,4 +594,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/malladisriharini/Leetcode_harini/tree/master/1201-ugly-number-iii) |
+## Flow Network
+|  |
+| ------- |
+| [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/malladisriharini/Leetcode_harini/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
 <!---LeetCode Topics End-->
