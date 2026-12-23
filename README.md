@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/malladisriharini/Leetcode_harini/tree/master/0735-asteroid-collision) |
+| [0766-toeplitz-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/malladisriharini/Leetcode_harini/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
+| [0766-toeplitz-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/malladisriharini/Leetcode_harini/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/malladisriharini/Leetcode_harini/tree/master/1020-number-of-enclaves) |
