@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/malladisriharini/Leetcode_harini/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/malladisriharini/Leetcode_harini/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/malladisriharini/Leetcode_harini/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/malladisriharini/Leetcode_harini/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/malladisriharini/Leetcode_harini/tree/master/0371-sum-of-two-integers) |
 | [0836-rectangle-overlap](https://github.com/malladisriharini/Leetcode_harini/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/malladisriharini/Leetcode_harini/tree/master/0866-prime-palindrome) |
@@ -608,4 +609,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/malladisriharini/Leetcode_harini/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/malladisriharini/Leetcode_harini/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
