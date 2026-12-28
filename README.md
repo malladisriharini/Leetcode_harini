@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/malladisriharini/Leetcode_harini/tree/master/0289-game-of-life) |
 | [0542-01-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/malladisriharini/Leetcode_harini/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/malladisriharini/Leetcode_harini/tree/master/0735-asteroid-collision) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/malladisriharini/Leetcode_harini/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/malladisriharini/Leetcode_harini/tree/master/0289-game-of-life) |
 | [0542-01-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0542-01-matrix) |
+| [0566-reshape-the-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/malladisriharini/Leetcode_harini/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/malladisriharini/Leetcode_harini/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0766-toeplitz-matrix) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/malladisriharini/Leetcode_harini/tree/master/0289-game-of-life) |
+| [0566-reshape-the-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/malladisriharini/Leetcode_harini/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/0867-transpose-matrix) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/malladisriharini/Leetcode_harini/tree/master/1252-cells-with-odd-values-in-a-matrix) |
