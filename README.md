@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/malladisriharini/Leetcode_harini/tree/master/1992-find-all-groups-of-farmland) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/malladisriharini/Leetcode_harini/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/malladisriharini/Leetcode_harini/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/malladisriharini/Leetcode_harini/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/malladisriharini/Leetcode_harini/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/malladisriharini/Leetcode_harini/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/malladisriharini/Leetcode_harini/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/malladisriharini/Leetcode_harini/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2315-count-asterisks](https://github.com/malladisriharini/Leetcode_harini/tree/master/2315-count-asterisks) |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/malladisriharini/Leetcode_harini/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/malladisriharini/Leetcode_harini/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/malladisriharini/Leetcode_harini/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/malladisriharini/Leetcode_harini/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/malladisriharini/Leetcode_harini/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/malladisriharini/Leetcode_harini/tree/master/0299-bulls-and-cows) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/malladisriharini/Leetcode_harini/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/malladisriharini/Leetcode_harini/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
